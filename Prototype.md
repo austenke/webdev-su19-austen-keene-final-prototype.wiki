@@ -1,0 +1,3 @@
+Heroku application url: https://pure-depths-72490.herokuapp.com/
+
+This prototype leverages the [Spotify API](https://developer.spotify.com/documentation/web-api) to query information about Spotify playlists based on search criteria. The name, curator, and image of each playlist is rendered. Users can click on the "Details" button on each playlist card to be taken to a more detailed view of the playlist that has the image, name, and artist of each song in the playlist. 
